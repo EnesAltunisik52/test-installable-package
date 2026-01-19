@@ -1,13 +1,13 @@
 [project]
 name = "test-installable-package"
-version = "0.1.0"
+version = "0.1.1"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "Enes Altunisik", email = "enes.altunisik@capgemini.com" }
-]
+authors = [{ name = "Enes Altunisik", email = "enes.altunisik@capgemini.com" }]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic>=2.12.5",
+]
 
 [project.scripts]
 test-installable-package = "test_installable_package:main"
